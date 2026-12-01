@@ -48,7 +48,7 @@ Landing page interactiva donde se pueden explorar recetas tradicionales de El Sa
 1. Clona el repositorio e instala dependencias:
 
    ```bash
-   git clone <URL-DE-TU-REPOSITORIO>
+   git clone https://github.com/RonaldJHdz/sabores
    cd sabores
    npm install
    ```
