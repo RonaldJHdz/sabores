@@ -1,0 +1,24 @@
+# dependencias
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# producción
+/build
+
+# variables de entorno (nunca subir credenciales)
+.env
+.env.local
+.env.*.local
+
+# varios
+.DS_Store
+*.pem
+npm-debug.log*
+*.tsbuildinfo
+
+# vercel
+.vercel
