@@ -3,7 +3,7 @@
 Recetario de cocina salvadoreña construido con **Next.js 16 (App Router)** y **Supabase**, desplegado en **Vercel**.
 Proyecto de la actividad *Dominio del App Router y Gestión de Datos* del curso **KODIGO — Desarrollo Web Moderno con Next.js y Arquitecturas Serverless**.
 
-🔗 **Sitio en producción:** _pega aquí la URL de Vercel_
+🔗 **Sitio en producción:** _https://sabores-psi.vercel.app/_
 
 ## Descripción del proyecto
 
