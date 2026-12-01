@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-5 py-8 text-sm">
         <p className="font-display text-lg font-semibold">Sabores de Cuscatlán</p>
         <p className="mt-1 text-crema/70">
-          Proyecto académico hecho con Next.js 16, Supabase y Vercel.
+          Proyecto de Kodigo hecho con Next.js 16, Supabase y Vercel.
         </p>
       </div>
     </footer>
